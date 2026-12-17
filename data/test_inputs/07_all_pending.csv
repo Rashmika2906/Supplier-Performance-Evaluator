@@ -1,0 +1,11 @@
+po_id,supplier,order_date,expected_date,received_date,units_ordered,units_rejected,unit_price
+PO-0001,EverGreen Textiles,2026-10-01,2026-10-13,,50,,12.62
+PO-0002,Granite Tools,2026-10-01,2026-10-17,,200,,14.55
+PO-0003,Falcon Electronics,2026-10-01,2026-10-12,,300,,14.6
+PO-0004,Cobalt Metals,2026-10-01,2026-10-16,,200,,13.75
+PO-0005,Falcon Electronics,2026-10-02,2026-10-22,,100,,13.53
+PO-0006,Falcon Electronics,2026-10-02,2026-10-13,,150,,13.71
+PO-0007,Cobalt Metals,2026-10-03,2026-10-20,,200,,13.84
+PO-0008,Cobalt Metals,2026-10-03,2026-10-11,,250,,13.6
+PO-0009,Granite Tools,2026-10-04,2026-10-13,,500,,14.26
+PO-0010,EverGreen Textiles,2026-10-04,2026-10-16,,200,,11.66

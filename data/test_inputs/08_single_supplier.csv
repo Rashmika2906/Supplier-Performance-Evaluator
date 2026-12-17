@@ -1,0 +1,8 @@
+po_id,supplier,order_date,expected_date,received_date,units_ordered,units_rejected,unit_price
+PO-0001,EverGreen Textiles,2026-10-01,2026-10-13,2026-10-13,50,0.0,12.62
+PO-0010,EverGreen Textiles,2026-10-04,2026-10-16,2026-10-18,200,2.0,11.66
+PO-0012,EverGreen Textiles,2026-10-05,2026-10-23,2026-10-23,200,6.0,12.47
+PO-0013,EverGreen Textiles,2026-10-05,2026-10-13,2026-10-11,200,4.0,12.16
+PO-0017,EverGreen Textiles,2026-10-06,2026-10-14,2026-10-13,50,1.0,12.04
+PO-0021,EverGreen Textiles,2026-10-08,2026-10-19,2026-10-26,100,1.0,11.6
+PO-0033,EverGreen Textiles,2026-10-16,2026-11-04,2026-11-02,200,0.0,12.31
