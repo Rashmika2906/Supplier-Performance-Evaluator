@@ -2,7 +2,7 @@
 
 Streamlit app that scores suppliers on **delivery, quality and cost** from purchase-order history, ranks them with a coded formula, and uses the **Groq API** to write review notes, an improvement email and a one-paragraph summary.
 
-**Live app:** `PASTE_YOUR_STREAMLIT_CLOUD_LINK_HERE`
+**Live app:** `https://supplier-performance-evaluatorgit.streamlit.app/`
 
 ## 1. Problem and dataset
 Procurement teams need a fair, explainable ranking of suppliers. Upload purchase-order history and get a ranked scorecard plus quarterly review notes.
