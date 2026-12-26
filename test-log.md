@@ -49,12 +49,12 @@ Worked example (Cobalt): 0.40 x (18/30) + 0.35 x (1 - 296/8100) + 0.25 x (10.936
 
 | # | Test input | Expected | Result (PASS / FAIL + note) |
 |---|-----------|----------|------------------------------|
-| L1 | Sample CSV, click Generate | Notes for all 8 suppliers, email, summary | |
-| L2 | Same run: email is for the lowest supplier (Cobalt Metals) | Email names Cobalt Metals, neutral tone, has Subject line | |
-| L3 | Same run: figures quoted in notes match the scorecard | No invented numbers | |
-| L4 | Remove `GROQ_API_KEY`, reload | Scorecard works, AI button disabled with warning | |
-| L5 | Put a wrong key in `.env` | Clear "Groq rejected the API key" message | |
-| L6 | Download all three files | CSV, Markdown, TXT open correctly | |
+| L1 | Sample CSV, click Generate | Notes for all 8 suppliers, email, summary | PASS on the live app (26 Dec 2026): the summary, 8 supplier notes and the email all appeared. |
+| L2 | Same run: email is for the lowest supplier (Cobalt Metals) | Email names Cobalt Metals, neutral tone, has Subject line | PASS: addressed to the Cobalt Metals team, has a Subject line, polite tone. A [Company Name] placeholder is left to edit before sending. |
+| L3 | Same run: figures quoted in notes match the scorecard | No invented numbers | PASS with a note: the figures in the summary and email (81.4%, 2.9%, 89.4, 97.0, 78.1, 60%, 3.7%, 30 orders, $13.39) match the scorecard. The email added the phrase "last quarter", which is not in the data, so emails must be checked before sending. |
+| L4 | Remove `GROQ_API_KEY`, reload | Scorecard works, AI button disabled with warning | PASS (seen earlier, before the key was added to Streamlit Secrets): the live app showed "No GROQ_API_KEY found, so AI features are disabled" and the scorecard still worked. Not repeated after the fix. |
+| L5 | Put a wrong key in `.env` | Clear "Groq rejected the API key" message | PASS (seen earlier while testing locally): the app showed "Groq rejected the API key". Also covered by the automated test `test_bug3_wrong_key_is_a_fatal_clear_message`. |
+| L6 | Download all three files | CSV, Markdown, TXT open correctly | Not tested yet on the live app. |
 
 ## C. Prompt change (ONE change) - fill in honestly
 

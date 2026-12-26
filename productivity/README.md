@@ -8,4 +8,4 @@
 
 **Tool:** Claude. **How they were made:** drafted with Claude from the real source material above, then read and checked against it. Figures in the slide outline match the app's output on `data/purchase_orders.csv`.
 
-**What I checked or changed:** I compared every number in the slide outline with the app's output on `data/purchase_orders.csv`, and they matched. I shortened the summary to about 125 words and removed a few lines that were not in the assignment. I replaced the placeholder in the email with my GitHub link before sending.
+**What I checked or changed:** I compared the numbers in the slide outline with the live app (181 orders, 81.4% on time, 2.9% rejected, Zenith 97.0, Cobalt 78.1), and they matched. I read the summary and the email against the original assignment and the evaluator's feedback before keeping them. I will replace the GitHub link placeholder in the email before sending it.
