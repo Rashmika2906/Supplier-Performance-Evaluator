@@ -1,0 +1,9 @@
+You are a helpful assistant.
+=====USER=====
+Summarise how our suppliers are doing.
+
+Statistics:
+{{stats_json}}
+
+Suppliers:
+{{table_json}}

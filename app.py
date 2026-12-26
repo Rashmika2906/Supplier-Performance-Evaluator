@@ -263,7 +263,8 @@ with st.container(border=True):
         )
     with right:
         st.markdown("**No file handy? Try a sample**")
-        use_sample = st.toggle("Use a bundled sample dataset", value=False, disabled=not SAMPLES)
+        # On by default, so a visitor sees the full scorecard and the AI button without uploading anything.
+        use_sample = st.toggle("Use a bundled sample dataset", value=bool(SAMPLES), disabled=not SAMPLES)
         sample_name = None
         if SAMPLES:
             sample_name = st.selectbox(
@@ -321,8 +322,8 @@ styles.render(
 
 signature = hashlib.md5((source_label + card.to_csv()).encode("utf-8")).hexdigest()
 
-tab_score, tab_charts, tab_ai, tab_how, tab_data = st.tabs(
-    ["🏆 Scorecard", "📊 Charts", "🤖 AI review", "🧮 How scoring works", "🗂 Data"]
+tab_score, tab_charts, tab_how, tab_data = st.tabs(
+    ["🏆 Scorecard", "📊 Charts", "🧮 How scoring works", "🗂 Data"]
 )
 
 # ---------------------------------------------------------------- Scorecard
@@ -391,8 +392,9 @@ with tab_charts:
         st.altair_chart(price_score_chart(cdf))
 
 # ---------------------------------------------------------------- AI review
-with tab_ai:
-    styles.render(styles.section_title("AI review notes, email and summary", "The AI only writes text from numbers computed above"))
+# Deliberately NOT inside a tab: the Generate button must be visible without clicking anything.
+with st.container():
+    styles.render(styles.section_title("🤖 AI review notes, email and summary", "The AI only writes text from numbers computed above"))
     api_ok = bool(llm.get_api_key())
     if not api_ok:
         st.warning("No GROQ_API_KEY found, so AI features are disabled. The scorecard still works.")

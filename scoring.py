@@ -6,6 +6,8 @@ the ranking comes only from the weighted score computed below
 """
 from __future__ import annotations
 
+import warnings as _warnings  # (a local list below is also called `warnings`)
+
 import pandas as pd
 
 # --------------------------------------------------------------------------
@@ -81,7 +83,9 @@ def validate_and_clean(raw: pd.DataFrame) -> tuple[pd.DataFrame, list[str]]:
     df["po_id"] = df["po_id"].fillna("").astype(str).str.strip()
     df["supplier"] = df["supplier"].fillna("").astype(str).str.strip()
     for col in DATE_COLUMNS:
-        df[col] = pd.to_datetime(df[col], errors="coerce")
+        with _warnings.catch_warnings():
+            _warnings.simplefilter("ignore", UserWarning)  # pandas warns when a column mixes date formats / junk
+            df[col] = pd.to_datetime(df[col], errors="coerce")
     for col in NUMERIC_COLUMNS:
         df[col] = pd.to_numeric(df[col], errors="coerce")
 

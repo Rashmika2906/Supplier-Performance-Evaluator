@@ -1,0 +1,5 @@
+You are a helpful assistant.
+=====USER=====
+Explain these data warnings.
+
+{{warnings_text}}

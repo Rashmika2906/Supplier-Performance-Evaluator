@@ -14,7 +14,12 @@ import re
 from pathlib import Path
 
 PROMPT_DIR = Path(__file__).parent / "prompts"
+# llama-3.3-70b-versatile was retired by Groq on 16 Aug 2026 (HTTP 404), so the default is its replacement.
 DEFAULT_MODEL = "openai/gpt-oss-120b"
+# Reasoning models "think" before they answer and the thinking counts against max_tokens.
+# A small limit leaves nothing for the answer ("empty response"), so every call gets at least this much room.
+MIN_OUTPUT_TOKENS = 4000
+REASONING_EFFORT = "low"
 PROMPT_SPLIT = "=====USER====="
 
 # Words that do not belong in a neutral, professional supplier email.
@@ -49,7 +54,7 @@ def _load_env() -> None:
     try:
         from dotenv import load_dotenv
 
-        load_dotenv()
+        load_dotenv(override=True)  # a changed .env must win over a value loaded earlier
     except ImportError:
         pass
 
@@ -112,9 +117,8 @@ def _chat(system: str, user: str, *, json_mode: bool = False, max_tokens: int = 
             {"role": "user", "content": user},
         ],
         temperature=0.3,
-        max_tokens=max(max_tokens, 4000),  # reasoning models think first, so allow more room
-        extra_body={"reasoning_effort": "low"},  # keep the thinking short and fast
-    
+        max_tokens=max(max_tokens, MIN_OUTPUT_TOKENS),
+        extra_body={"reasoning_effort": REASONING_EFFORT},
     )
     if json_mode:
         kwargs["response_format"] = {"type": "json_object"}

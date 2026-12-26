@@ -1,0 +1,139 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "runs": 3,
+  "results": {
+    "01": {
+      "title": "Supplier review note (JSON)",
+      "name": "review_note",
+      "v1": {
+        "runs_ok": 3,
+        "errors": [],
+        "mean_pct": 94.44444444444444,
+        "failed_counts": {
+          "no invented numbers": 1
+        },
+        "sample_output": "{\"strengths\":[\"Score of 78.1 indicates solid overall performance\",\"All 30 orders have been received with no pending items\"],\"issues\":[\"On\u2011time delivery at 60.0% is well below the portfolio average of 81.4%\",\"Rejection rate of 3.7% exceeds the portfolio average of 2.9%\",\"Price premium of 22.4% over the cheapest supplier suggests higher cost\"],\"recommendation\":\"Focus on improving delivery reliability and cost competitiveness while maintaining quality.\"}"
+      },
+      "v2": {
+        "runs_ok": 3,
+        "errors": [],
+        "mean_pct": 88.88888888888887,
+        "failed_counts": {
+          "no invented numbers": 2
+        },
+        "sample_output": "{\"strengths\":[\"Average days late when late or on\u2011time is modest at 2.2 days\",\"Received 30 orders indicating a solid order volume\"],\"issues\":[\"On\u2011time delivery is low at 60.0% (portfolio average 81.4%)\",\"Rejection rate is above portfolio average at 3.7% vs 2.9%\",\"Price premium over cheapest supplier is high at 22.4%\"],\"recommendation\":\"Monitor delivery performance and pricing while maintaining the current order volume.\"}"
+      }
+    },
+    "02": {
+      "title": "Improvement email",
+      "name": "improvement_email",
+      "v1": {
+        "runs_ok": 3,
+        "errors": [],
+        "mean_pct": 62.96296296296297,
+        "failed_counts": {
+          "body is 120-200 words": 3,
+          "no invented numbers": 3,
+          "does not mention rank or score": 3,
+          "invites a call": 1
+        },
+        "sample_output": "Subject: Review of Recent Performance \u2013 Cobalt Metals (Supplier Rank\u202f8)\n\nDear\u202f[Supplier Contact Name],\n\nI hope you are well. As part of our regular supplier performance review, I wanted to share the latest results for Cobalt Metals and discuss a few areas where we can work together to improve our partnership.\n\n**Performance Summary (Q3\u202f2024)**  \n\n| Metric | Current Value | Comment |\n|--------|---------------|---------|\n| **Overall Score** | **78.1\u202f/\u202f100** | Solid, but there is room for growth toward the 85\u201190 range we target for core suppliers. |\n| **On\u2011time Delivery** | **60\u202f%** | Below our internal benchmark of 85\u202f%. |\n| **Average Days Late (when late)** | **2.2\u202fdays** | Consistently late deliveries are modestly delayed, but the frequency is a concern. |\n| **Rejection Rate** | **3.7\u202f%** | Slightly above our acceptable threshold of 3\u202f%. |\n| **Average Unit Price** | **$13.39** | This is 22.4\u202f% higher than the cheapest qualified supplier. |\n| **Orders Received** | **30** | All orders have been closed; no pending items. |\n| **Low\u2011Sample Warning** | **No** | No quality\u2011sample alerts at this time. |\n\n**Key Observations**\n\n1. **On\u2011time Delivery (60\u202f%)** \u2013 Timely delivery is critical for our production schedule. The current rate is impacting downstream planning and inventory levels.  \n2. **Rejection Rate (3.7\u202f%)** \u2013 While not dramatically high, each rejection incurs additional inspection and re\u2011work costs.  \n3. **Price Premium (22.4\u202f%)** \u2013 Your unit price is notably higher than the lowest\u2011cost alternative. We understand that product quality and reliability can justify a premium, but the current delivery and quality metrics make it harder to justify the extra cost.\n\n**Proposed Action Items**\n\n| Action | Owner | Target Completion |\n|--------|-------|--------------------|\n| **Root\u2011cause analysis of late deliveries** \u2013 Identify bottlenecks (e.g., production scheduling, logistics, customs). | Cobalt Metals \u2013 Logistics/Operations Team | 2\u202fweeks (by\u202f15\u202fJan\u202f2025) |\n| **Implement a corrective plan** \u2013 Adjust production lead times or add buffer capacity to raise on\u2011time delivery to \u2265\u202f80\u202f%. | Cobalt Metals \u2013 Production Manager | 6\u202fweeks (by\u202f31\u202fJan\u202f2025) |\n| **Quality improvement** \u2013 Review the 3.7\u202f% rejection incidents, share defect logs, and agree on preventive actions. | Joint QA Review (your team & ours) | 4\u202fweeks (by\u202f22\u202fJan\u202f2025) |\n| **Pricing review** \u2013 Provide a cost breakdown and explore options for volume discounts or alternative material grades that could reduce the premium. | Cobalt Metals \u2013 Sales/Finance | 8\u202fweeks (by\u202f7\u202fFeb\u202f2025) |\n| **Monthly performance checkpoint** \u2013 Short\u2011status call to track progress on the above items. | Both parties | Starting\u202fmid\u2011January, 30\u202fmin each month |\n\n**Next Steps**\n\nI propose a brief conference call next week to discuss the findings and agree on the action plan. Please let me know your availability on **Tuesday (Jan\u202f2) or Thursday (Jan\u202f4) between 10:00\u202f\u2013\u202f12:00\u202fEST**, or suggest an alternative slot that works for you.\n\nWe value the long\u2011standing relationship with Cobalt Metals and are confident that, with focused improvements, we can raise your performance to a level that benefits both parties.\n\nThank you for your attention to these matters. I look forward to your response.\n\nBest regards,\n\n[Your Name]  \n[Your Title]  \n[Your Company]  \n[Phone] | [Email]  \n\n---  \n\n*Please treat this email as a constructive performance review. Our goal is collaborative improvement, not punitive action.*"
+      },
+      "v2": {
+        "runs_ok": 3,
+        "errors": [],
+        "mean_pct": 88.88888888888887,
+        "failed_counts": {
+          "no invented numbers": 3
+        },
+        "sample_output": "Subject: Partnership Review and Opportunities for Performance Enhancement  \n\nDear Cobalt Metals Team,\n\nThank you for your continued partnership with [Company Name]. We value the collaboration and the quality of metal products you provide. Our recent performance data shows an on\u2011time delivery rate of 60\u202f% and a rejection rate of 3.7\u202f% across the 30 orders received this quarter. While the average unit price of $13.39 is competitive, we see opportunities to improve delivery reliability and product acceptance.\n\nTo support mutual success, we suggest discussing the following targets for the next quarter:\n1. Increase on\u2011time delivery to at least 75\u202f% of total orders.  \n2. Reduce the rejection percentage to 2.0\u202f% or lower.  \n3. Limit average lateness to 1.0 day when deliveries are late.\n\nWe would appreciate the chance to explore these suggestions together and identify any support you may need. Could we schedule a brief 30\u2011minute review call next week? Please let us know your availability.\n\nThank you again for your commitment. We look forward to strengthening our collaboration.\n\nBest regards,  \n[Your Name]  \n[Your Title]  \n[Company Name]"
+      }
+    },
+    "03": {
+      "title": "Supplier-base summary",
+      "name": "base_summary",
+      "v1": {
+        "runs_ok": 3,
+        "errors": [],
+        "mean_pct": 33.333333333333336,
+        "failed_counts": {
+          "one paragraph (no line breaks)": 3,
+          "80-120 words": 3,
+          "no bullet points": 3,
+          "no invented numbers": 2,
+          "names the top and the lowest supplier": 1
+        },
+        "sample_output": "**Overall picture**\n\n- **181 orders** have been placed with **8 scored suppliers**.  \n- **14 orders** are still pending.  \n- **On\u2011time delivery** across the network is **81.4\u202f%** (well above the 70\u202f% industry baseline).  \n- **Rejection rate** is low at **2.9\u202f%**, indicating good quality control.  \n- The **average supplier score** is **89.4**, showing a high\u2011performing base overall.  \n\n**Top performer**\n\n| Supplier | Score | On\u2011time % | Rejection % | Avg. unit price |\n|----------|-------|-----------|-------------|-----------------|\n| **Zenith Micro Parts** | **97.0** | **100\u202f%** | **1.0\u202f%** | $12.22 |\n\n- Perfect on\u2011time record and the highest score.  \n- Price is mid\u2011range compared with peers, offering strong value.\n\n**Mid\u2011tier leaders**\n\n| Rank | Supplier | Score | On\u2011time % | Rejection % | Avg. unit price |\n|------|----------|-------|-----------|-------------|-----------------|\n| 2 | Apex Components | 95.3 | 96.8\u202f% | 0.9\u202f% | $12.50 |\n| 3 | Delta Packaging | 92.9 | 88.0\u202f% | 6.5\u202f% | $10.94 |\n| 4 | Granite Tools | 90.8 | 94.1\u202f% | 0.8\u202f% | $14.83 |\n| 5 | BlueRiver Plastics | 90.5 | 81.8\u202f% | 2.2\u202f% | $11.62 |\n\n- All score above 90 and maintain on\u2011time rates \u2265\u202f88\u202f%.  \n- Delta Packaging\u2019s rejection rate (6.5\u202f%) is the only outlier in this group; it may need a quality\u2011review focus.  \n- Prices range from $10.94 (most economical) to $14.83 (premium).\n\n**Lower\u2011tier suppliers**\n\n| Rank | Supplier | Score | On\u2011time % | Rejection % | Avg. unit price |\n|------|----------|-------|-----------|-------------|-----------------|\n| 6 | EverGreen Textiles | 87.9 | 77.3\u202f% | 1.6\u202f% | $12.12 |\n| 7 | Falcon Electronics | 82.3 | 73.7\u202f% | 4.7\u202f% | $14.03 |\n| 8 | **Cobalt Metals** | **78.1** | **60.0\u202f%** | **3.7\u202f%** | $13.39 |\n\n- Scores dip below 90 and on\u2011time performance falls under 80\u202f%.  \n- **Cobalt Metals** is the weakest link: the lowest score (78.1), only 60\u202f% on\u2011time delivery, and a modest rejection rate.  \n- Falcon Electronics also shows a higher rejection rate (4.7\u202f%) and sub\u201175\u202f% on\u2011time delivery.\n\n**Key take\u2011aways & actions**\n\n1. **Maintain the strong relationship with Zenith Micro Parts** \u2013 they deliver flawlessly and score the highest. Consider expanding volume with them if capacity allows.  \n2. **Watch Delta Packaging\u2019s quality** \u2013 its rejection rate (6.5\u202f%) is well above the network average. A root\u2011cause analysis or tighter incoming inspection may be warranted.  \n3. **Improve the lower\u2011tier group**:  \n   - Set a corrective\u2011action plan for **Cobalt Metals** to lift on\u2011time delivery above 70\u202f% and raise the score.  \n   - For **Falcon Electronics**, focus on reducing rejections (target <\u202f2\u202f%).  \n   - Offer coaching or performance\u2011based incentives to **EverGreen Textiles** to bring on\u2011time delivery up to the 80\u202f%+ range.  \n4. **Pending orders (14)** represent ~7.7\u202f% of total activity. Track them closely; any that belong to the lower\u2011tier suppliers should be prioritized for follow\u2011up.  \n5. **Cost perspective**: The most cost\u2011effective supplier (Delta Packaging at $10.94/unit) also has the highest rejection rate, so balance price against quality risk. Granite Tools, while pricier ($14.83), delivers excellent quality and timeliness.\n\n**Bottom line:** The supplier base is performing well overall, with a solid average score and on\u2011time rate. A few outliers\u2014particularly Cobalt Metals and Delta Packaging\u2014need targeted improvement to keep the network\u2019s reliability and cost efficiency at peak levels."
+      },
+      "v2": {
+        "runs_ok": 2,
+        "errors": [
+          "Groq rate limit reached. Wait a minute and try again."
+        ],
+        "mean_pct": 100.0,
+        "failed_counts": {},
+        "sample_output": "The procurement portfolio comprises eight scored suppliers handling 181 orders, with 14 orders still pending; overall on\u2011time delivery stands at 81.4\u202f% while the rejection rate is 2.9\u202f%. Zenith Micro Parts leads the base with a score of 97.0, perfect on\u2011time performance (100\u202f%) and a low rejection rate of 1.0\u202f%, whereas Cobalt Metals ranks lowest at a score of 78.1, delivering on time only 60\u202f% of the time and showing a 3.7\u202f% rejection rate. The average supplier score is 89.4, and the average unit price across the network ranges from $10.94 to $14.83."
+      }
+    },
+    "04": {
+      "title": "Data-quality explainer",
+      "name": "data_quality_note",
+      "v1": {
+        "runs_ok": 2,
+        "errors": [
+          "Groq rate limit reached. Wait a minute and try again."
+        ],
+        "mean_pct": 21.42857142857143,
+        "failed_counts": {
+          "one bullet per warning": 2,
+          "plain English (no jargon)": 2,
+          "each bullet says how to fix it": 2,
+          "150 words or fewer in total": 2,
+          "no invented numbers": 2,
+          "each bullet is 25 words or fewer": 1
+        },
+        "sample_output": "Below is a plain\u2011English walk\u2011through of what each of the warning messages means, why the data\u2011cleaning routine generated it, and what you (or the downstream process) should do about it.\n\n| # | Warning text | What actually happened in the source file | Why the routine flagged it | What the warning tells you to do / what the data looks like after the warning |\n|---|--------------|-------------------------------------------|----------------------------|--------------------------------------------------------------------------|\n| 1 | **\u201c2 duplicate po_id row(s) were removed.\u201d** | Two rows in the file had the same **Purchase Order ID** (`po_id`). A purchase\u2011order identifier is supposed to be unique \u2013 it is the primary key that ties together the order header, line items, receipts, etc. | The loader detected that the same `po_id` appeared more than once. Keeping both would create ambiguity (which row is the \u201creal\u201d order?) and could cause downstream joins to multiply rows unintentionally. | The duplicate rows were **deleted** from the dataset, leaving only the first (or the last, depending on the implementation) occurrence of each `po_id`. If you need the missing information, you must locate the duplicate rows in the original file and decide which one is correct, or merge the information manually. |\n| 2 | **\u201c3 row(s) skipped: unreadable order_date or expected_date.\u201d** | Three records contained dates that could not be parsed. Examples: `order_date = \"2023/13/01\"` (month 13), `expected_date = \"??/02/2023\"`, or the field was empty/contains non\u2011date text. | The date\u2011parsing routine threw an error because the string did not match any of the accepted date formats (e.g., `YYYY\u2011MM\u2011DD`, `MM/DD/YYYY`, ISO 8601). Since both `order_date` (when the order was placed) and `expected_date` (when delivery is expected) are required for scheduling and lead\u2011time calculations, the row cannot be safely used. | Those three rows are **excluded** from the cleaned dataset. If you need them, you must correct the date strings in the source file (e.g., fix typos, supply missing values, or convert to a standard format) and reload. |\n| 3 | **\u201c2 row(s) skipped: unit_price is not a positive number.\u201d** | Two rows had a `unit_price` that was zero, negative, or non\u2011numeric (e.g., `-5.00`, `0`, or `\"free\"`). | A unit price represents how much each unit costs; a non\u2011positive value makes no business sense and would break cost calculations, profit margins, and downstream financial reports. | Those rows are **dropped**. To keep them you must supply a valid positive numeric price (e.g., `12.34`). If the price truly is zero (e.g., a promotional giveaway), you may need to add a separate flag column to indicate \u201cprice\u2011waived\u201d instead of using the `unit_price` field. |\n| 4 | **\u201c4 row(s) skipped: received order with missing/negative units_rejected, or more rejected than ordered.\u201d** | Four receipt records had problems with the `units_rejected` column: <ul><li>the field was blank or null,</li><li>the value was negative (e.g., `-3`), or</li><li>the number of rejected units exceeded the number of units originally ordered (e.g., ordered\u202f=\u202f10, rejected\u202f=\u202f12).</li></ul> | `units_rejected` must be a non\u2011negative integer **\u2264** `units_ordered`. A missing or negative value is meaningless, and rejecting more units than were ordered is logically impossible. Keeping such rows would corrupt inventory and quality\u2011control metrics. | Those rows are **removed**. To salvage them you need to: <ul><li>fill in the missing value (usually `0` if nothing was rejected),</li><li>correct any negative entry, and/or</li><li>verify the original order quantity and adjust either `units_ordered` or `units_rejected` so the inequality holds.</li></ul> |\n| 5 | **\u201c5 row(s) skipped: received_date is earlier than order_date.\u201d** | Five receipt rows listed a `received_date` (the date the goods arrived) that predates the `order_date` (the date the purchase order was created). Example: `order_date = 2023\u201104\u201115`, `received_date = 2023\u201104\u201110`. | Chronologically this cannot happen\u2014an order must be placed before it can be received. Such a mismatch indicates a data entry error, a wrong date format, or a copy\u2011paste mistake. | Those rows are **excluded**. To fix them you must locate the correct dates in the source system (ERP, WMS, etc.) and replace the erroneous values. If the dates are actually correct but the fields were swapped, you can swap them during cleaning. |\n\n### General Take\u2011aways\n\n1. **All warnings result in rows being *removed* from the final clean dataset.** The loader prefers to drop bad data rather than guess, which protects downstream analytics from silently propagating errors.\n2. **The root cause is usually human data\u2011entry or integration\u2011format problems** (duplicate keys, malformed dates, missing numeric values, logical inconsistencies).  \n   - Implement validation at the point of entry (e.g., UI constraints, database triggers) to catch these issues before they reach the import file.\n3. **If you need the missing rows, you must go back to the source system** (order entry screen, supplier feed, CSV export) and correct the fields according to the explanations above, then re\u2011run the import.\n4. **Document the corrections** (who changed what, when, and why) so you have an audit trail\u2014especially for financial fields like `unit_price` and inventory fields like `units_rejected`.\n\n### Quick \u201cWhat\u2011to\u2011do\u201d Checklist\n\n| Issue | Fix in source | Re\u2011run import? |\n|-------|---------------|----------------|\n| Duplicate `po_id` | Keep only one row per PO, or merge complementary columns into a single row. | \u2705 |\n| Unreadable dates | Convert to a standard format (`YYYY\u2011MM\u2011DD`) and ensure all dates are present. | \u2705 |\n| Non\u2011positive `unit_price` | Enter a positive numeric price; if the item is free, decide on a convention (e.g., price = 0 with a separate \u201cpromo\u201d flag). | \u2705 |\n| Bad `units_rejected` | Set missing values to 0, correct negatives, ensure `units_rejected \u2264 units_ordered`. | \u2705 |\n| `received_date` < `order_date` | Verify which date is wrong and correct it; possibly swap if they were entered in the wrong column. | \u2705 |\n\nOnce the source file is cleaned according to the above, the import should complete without those warnings, and you\u2019ll have a reliable dataset for reporting, forecasting, and inventory management."
+      },
+      "v2": {
+        "runs_ok": 2,
+        "errors": [
+          "Groq rate limit reached. Wait a minute and try again."
+        ],
+        "mean_pct": 92.85714285714286,
+        "failed_counts": {
+          "each bullet says how to fix it": 1
+        },
+        "sample_output": "- 2 duplicate po_id rows were removed; delete or correct the repeated po_id values in the CSV.  \n- 3 rows skipped due to unreadable order_date or expected_date; fix the date format so both columns contain valid dates.  \n- 2 rows skipped because unit_price is not a positive number; replace the non\u2011positive values with a valid positive price.  \n- 4 rows skipped for missing, negative, or excessive units_rejected; ensure units_rejected is present, non\u2011negative, and not greater than units ordered.  \n- 5 rows skipped because received_date is earlier than order_date; correct the received_date so it occurs on or after the order_date."
+      }
+    },
+    "05": {
+      "title": "Management slide outline",
+      "name": "slide_outline",
+      "v1": {
+        "runs_ok": 1,
+        "errors": [
+          "Groq rate limit reached. Wait a minute and try again.",
+          "Groq rate limit reached. Wait a minute and try again."
+        ],
+        "mean_pct": 16.666666666666668,
+        "failed_counts": {
+          "exactly 5 numbered slides with titles": 1,
+          "2-3 bullets on every slide": 1,
+          "each bullet is 15 words or fewer": 1,
+          "no invented numbers": 1,
+          "220 words or fewer in total": 1
+        },
+        "sample_output": "**Slide Deck Outline \u2013 Supplier Performance Overview**\n\n---\n\n### 1. Title Slide  \n- **Title:** Supplier Performance Dashboard \u2013 FY\u202f2024 Q4  \n- **Subtitle:** Key Metrics, Rankings & Action Items  \n- **Prepared by:** [Your Name / Team]  \n- **Date:** 26\u202fDec\u202f2026  \n\n---\n\n### 2. Executive Summary  \n- **Total orders evaluated:** 181  \n- **Suppliers scored:** 8 (100\u202f% coverage)  \n- **Pending orders:** 14 (7.7\u202f% of total)  \n- **Overall on\u2011time delivery:** **81.4\u202f%**  \n- **Overall rejection rate:** **2.9\u202f%**  \n- **Average supplier score:** **89.4 / 100**  \n- **Top performer:** **Zenith Micro Parts** (Score\u202f97, 100\u202f% OT)  \n- **Lowest performer:** **Cobalt Metals** (Score\u202f78.1, 60\u202f% OT)  \n\n---\n\n### 3. Performance Snapshot \u2013 High\u2011Level KPIs  \n| KPI | Value | Trend vs. Prior Period* |\n|-----|-------|--------------------------|\n| On\u2011time Delivery % | **81.4\u202f%** | \u25b2 / \u25bc (insert) |\n| Rejection % | **2.9\u202f%** | \u25b2 / \u25bc (insert) |\n| Average Supplier Score | **89.4** | \u25b2 / \u25bc (insert) |\n| Pending Orders | **14** | \u25b2 / \u25bc (insert) |\n\n*Add a simple arrow or color\u2011code to show improvement or decline.\n\n---\n\n### 4. Supplier Ranking Overview  \n- Bar chart / column chart showing **Score** (Y\u2011axis) for all 8 suppliers, ordered by rank.  \n- Highlight **Zenith Micro Parts** (gold) and **Cobalt Metals** (red).  \n\n---\n\n### 5. Deep\u2011Dive \u2013 Top 3 Suppliers  \n| Supplier | Score | On\u2011time % | Rejection % | Avg. Unit Price |\n|----------|-------|----------|-------------|-----------------|\n| **Zenith Micro Parts** | **97.0** | **100\u202f%** | 1.0\u202f% | $12.22 |\n| Apex Components | 95.3 | 96.8\u202f% | 0.9\u202f% | $12.50 |\n| Delta Packaging | 92.9 | 88.0\u202f% | 6.5\u202f% | $10.94 |\n\n- **Key take\u2011aways:**  \n  - Zenith delivers perfect timeliness with low rejections \u2013 a benchmark for the network.  \n  - Apex shows strong price\u2011performance balance.  \n  - Delta\u2019s rejection rate is higher than the average; opportunity to tighten quality checks.\n\n---\n\n### 6. Deep\u2011Dive \u2013 Bottom 2 Suppliers  \n| Supplier | Score | On\u2011time % | Rejection % | Avg. Unit Price |\n|----------|-------|----------|-------------|-----------------|\n| **Cobalt Metals** (Rank\u202f8) | **78.1** | **60\u202f%** | 3.7\u202f% | $13.39 |\n| Falcon Electronics (Rank\u202f7) | 82.3 | 73.7\u202f% | 4.7\u202f% | $14.03 |\n\n- **Issues to address:**  \n  - Cobalt\u2019s on\u2011time delivery is 21\u202fpts below the overall average.  \n  - Falcon\u2019s rejection rate is the highest among the group.  \n- **Potential actions:**  \n  - Conduct root\u2011cause analysis (logistics, capacity, quality).  \n  - Set corrective\u2011action deadlines and monitor weekly.\n\n---\n\n### 7. Cost Perspective \u2013 Avg. Unit Price Comparison  \n- Scatter plot: **Score** (X\u2011axis) vs. **Avg. Unit Price** (Y\u2011axis).  \n- Insight: Most high\u2011scoring suppliers sit near the mid\u2011price band, indicating good value\u2011for\u2011money.  \n- Highlight outliers (Granite Tools & Falcon Electronics) with higher prices.\n\n---\n\n### 8. Pending Orders & Risk Exposure  \n- Pie chart: **Completed vs. Pending** (81\u202f% completed, 19\u202f% pending).  \n- List of pending orders by supplier (if available) \u2013 focus on those tied to low\u2011performing suppliers.  \n- Recommendation: Prioritize pending orders with **Cobalt Metals** and **Falcon Electronics** to avoid further delays.\n\n---\n\n### 9. Action Plan & Recommendations  \n\n| Area | Recommendation | Owner | Timeline |\n|------|----------------|-------|----------|\n| **On\u2011time Delivery** | Set minimum OT threshold\u202f\u2265\u202f90\u202f% for all contracts. | Procurement Lead | Q1\u202f2027 |\n| **Rejection Rate** | Implement quarterly quality audits for suppliers >\u202f2\u202f% rejection. | Quality Manager | Start\u202fFeb\u202f2027 |\n| **Supplier Development** | Co\u2011create improvement plan with Cobalt Metals (logistics, forecasting). | Supplier\u2011Dev Team | 30\u202fdays |\n| **Cost Optimization** | Negotiate price adjustments with high\u2011price, high\u2011score suppliers (Granite, Falcon). | Category Manager | Q2\u202f2027 |\n| **Data Visibility** | Deploy real\u2011time dashboard (Power\u202fBI) for OT & rejection metrics. | IT / Analytics | 60\u202fdays |\n\n---\n\n### 10. Closing & Q&A  \n- Recap of key insights: strong overall score, but on\u2011time delivery still below target; focus needed on bottom performers.  \n- Open floor for questions, feedback, and next\u2011step alignment.  \n\n---\n\n**Appendix (optional slides)**  \n- Full supplier data table.  \n- Historical trend graphs (last 4 quarters).  \n- Methodology for scoring & KPI calculations."
+      },
+      "v2": {
+        "runs_ok": 2,
+        "errors": [
+          "Groq rate limit reached. Wait a minute and try again."
+        ],
+        "mean_pct": 100.0,
+        "failed_counts": {},
+        "sample_output": "Slide 1: Overview  \n- 181 total orders across 8 suppliers, 14 orders pending.  \n- Overall on\u2011time delivery 81.4%, rejection rate 2.9%.  \n\nSlide 2: Top Performers  \n- Zenith Micro Parts leads with 97.0 score, 100% on\u2011time, 1% rejection.  \n- Apex Components scores 95.3, on\u2011time 96.8%, rejection 0.9%.  \n\nSlide 3: Concerns \u2013 Lowest Scoring Supplier  \n- Cobalt Metals ranks 8 with 78.1 score, 60% on\u2011time.  \n- Rejection rate 3.7% and avg unit price $13.39.  \n\nSlide 4: Data Caveats  \n- Pending orders (14) may affect upcoming performance metrics.  \n- Suppliers with few orders could skew on\u2011time and rejection percentages.  \n\nSlide 5: Recommended Next Steps  \n- Review contracts with Cobalt Metals to improve delivery reliability.  \n- Monitor pending orders and update metrics after fulfillment."
+      }
+    }
+  }
+}
