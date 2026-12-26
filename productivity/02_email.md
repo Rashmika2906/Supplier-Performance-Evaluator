@@ -15,7 +15,7 @@ Thank you for the detailed evaluation of my AI-38 submission. I have worked thro
 - The live app now opens with the sample data already loaded, so the AI button is visible straight away, and the Groq key is stored in the app's Secrets
 
 Live app: https://supplier-performance-evaluatorgit.streamlit.app/
-Repository: [add your GitHub link]
+Repository: https://github.com/Rashmika2906/Supplier-Performance-Evaluator
 
 Please let me know if anything else needs attention.
 
@@ -23,4 +23,4 @@ Kind regards,
 Rashmika S
 Third-year Computer Science Engineering, Sathyabama Institute of Science and Technology, Chennai
 
-> Send this only after you have pushed the changes and added the key to Streamlit Secrets, so that every line in it is true.
+
